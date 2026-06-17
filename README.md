@@ -12,8 +12,8 @@ Para que o ambiente operasse de maneira isolada e segura, foi montada a seguinte
 | :--- | :--- | :--- |
 | **Sistema Atacante** | Kali Linux (VM em VirtualBox/VMware) | Hospedagem do servidor GoPhish |
 | **Sistema Alvo** | Windows (VM em VirtualBox/VMware) | Cliente que recebe e interage com o teste |
-| **Configuração de Rede** | Modo Bridge (ou Host-Only) | Garante comunicação direta entre a VM e o Host |
-| **Ferramenta Principal**| GoPhish v0.X | Gerenciamento centralizado da campanha |
+| **Configuração de Rede** | NAT | 
+| **Ferramenta Principal**| GoPhish | Gerenciamento centralizado da campanha |
 
 > ⚠️ **Nota de Segurança:** Todas as configurações foram realizadas em ambiente controlado e direcionadas estritamente para contas e máquinas de testes próprios.
 
