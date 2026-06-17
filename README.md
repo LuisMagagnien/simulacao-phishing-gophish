@@ -1,7 +1,7 @@
 # 🎣 Laboratório Prático: Simulação de Phishing e Conscientização com GoPhish
 
 ## 1. INTRODUÇÃO
-Este repositório tem o objetivo de documentar detalhadamente o meu processo de aprendizado na ferramenta *open source* **GoPhish**. O foco do projeto é compreender a mecânica de ataques de Engenharia Social para estruturar campanhas de simulação de e-mail phishing, coletar métricas de comportamento e aplicar melhorias na conscientização de usuários.
+Este repositório tem o objetivo de documentar detalhadamente o meu processo de aprendizado na ferramenta *open source* **GoPhish**. O foco do projeto é compreender a mecânica de ataques de Engenharia Social para estruturar a simulação de e-mail phishing e aplicar melhorias na conscientização de usuários.
 
 ---
 
@@ -13,7 +13,7 @@ Para que o ambiente operasse de maneira isolada e segura, foi montada a seguinte
 | **Sistema Atacante** | Kali Linux (VM em VirtualBox/VMware) | Hospedagem do servidor GoPhish |
 | **Sistema Alvo** | Windows (VM em VirtualBox/VMware) | Cliente que recebe e interage com o teste |
 | **Configuração de Rede** | NAT | 
-| **Ferramenta Principal**| GoPhish | Gerenciamento centralizado da campanha |
+| **Ferramenta Principal**| GoPhish |
 
 > ⚠️ **Nota de Segurança:** Todas as configurações foram realizadas em ambiente controlado e direcionadas estritamente para contas e máquinas de testes próprios.
 
