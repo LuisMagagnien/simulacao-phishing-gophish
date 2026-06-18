@@ -39,7 +39,6 @@ A *Landing Page* é a página falsa para onde o usuário é direcionado ao clica
 
 *   **Clonagem de Interface:** Utilizou-se a função *Clone Page* do GoPhish para importar a interface visual de uma tela de login real.
 *   **Captura de Métricas:** Ativou-se a opção de capturar a submissão de dados (`Capture Submitted Data`).
-    *   *Nota:* O GoPhish apenas registra o evento de submissão para comprovar a falha de segurança no relatório, sem armazenar dados confidenciais em texto claro.
 *   **Redirecionamento:** Após clicar em "Entrar", o usuário é redirecionado para a página legítima do serviço ou para um portal de treinamento de segurança corporativo.
 
 ### 3.4. Execução e Monitoramento da Campanha
