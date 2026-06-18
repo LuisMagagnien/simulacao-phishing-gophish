@@ -1,4 +1,4 @@
-# 🎣 Laboratório Prático: Simulação de Phishing e Conscientização com GoPhish
+#  Laboratório Prático: Simulação de Phishing e Conscientização com GoPhish
 
 ## 1. INTRODUÇÃO
 Este repositório tem o objetivo de documentar detalhadamente o meu processo de aprendizado na ferramenta *open source* **GoPhish**. O foco do projeto é compreender a mecânica de ataques de Engenharia Social para estruturar a simulação de e-mail phishing e aplicar melhorias na conscientização de usuários.
