@@ -15,8 +15,6 @@ Para que o ambiente operasse de maneira isolada e segura, foi montada a seguinte
 | **Configuração de Rede** | NAT | 
 | **Ferramenta Principal**| GoPhish |
 
-> ⚠️ **Nota de Segurança:** Todas as configurações foram realizadas em ambiente controlado e direcionadas estritamente para contas e máquinas de testes próprios.
-
 ---
 
 ## 3. PROCESSOS EXECUTADOS
